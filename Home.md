@@ -8,6 +8,10 @@
  <img width="500" height="300" src="https://github.com/Himani324/MERN-with-AI-codegrader/blob/5634e23092c0591208d7a0f69b9bda97f67e142b/frontendcg/src/assets/Images/Picture1.png">
 </p>
 
+# Project Demo Video:
+<a href="https://youtu.be/g_ZKlEempc4"> 
+ Video Link: CodeGrader Demo
+</a> 
 
 # Project Description:
 The Code Grader project aims to streamline the assignment grading process in educational settings by leveraging advanced language models and automation techniques. Unlike traditional grading methods that are often time-consuming and prone to errors, Code Grader offers an innovative solution that enhances efficiency and accuracy. By integrating Language Model models like LLM with the Ollama API, Code Grader automates the grading process, significantly reducing grading time by up to 60%. This automation not only saves valuable time for educators but also ensures consistent and objective grading standards across assignments.
